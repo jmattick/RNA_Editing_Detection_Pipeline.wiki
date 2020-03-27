@@ -12,5 +12,6 @@ Parameters:
 * `-o` or `--output`: path to output directory
 
 Example:
-```nohup python3 get_SRA_data.py -a acc.txt -o output_path &
+```
+nohup python3 get_SRA_data.py -a acc.txt -o output_path &
 ```
