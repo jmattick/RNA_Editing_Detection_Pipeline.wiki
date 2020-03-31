@@ -27,5 +27,5 @@ Parameters:
 
 Example:
 ```
-nohup python3 get_SRA_data.py -a acc.txt -o output_path &
+nohup python3 get_WGS_data.py -a acc.txt -o output_path &
 ```
