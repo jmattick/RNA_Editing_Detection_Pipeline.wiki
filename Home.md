@@ -24,6 +24,18 @@ Example:
 ```
 nohup python3 get_reference_data.py -i reference_data.txt -o output_path &
 ```
+### Index Genome for STAR
+1. Run ``index_genome_STAR.py`` to index the genome for STAR. 
+
+Parameters: 
+*`-f- or `--fasta`: path to genome fasta file
+*`-a` or `--gtf_annotation`: path to genome gtf annotation
+*`-o` or `--output`: path to output directory
+
+Example:
+```
+nohup python3 index_genome_STAR.py -f genome.fa -a annotation.gtf -o index_output/ &
+```
 
 ### Retrieve Fastq Files from SRA
 
