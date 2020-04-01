@@ -59,6 +59,7 @@ Parameters:
 * `-o` or `--output`: path to output directory
 
 Example: 
+
 PE data
 ```
 nohup python3 fastp.py -f fastq_dir -o output_dir &
