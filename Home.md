@@ -50,6 +50,23 @@ Example:
 ```
 nohup python3 get_SRA_data.py -a acc.txt -o output_path &
 ```
+### Trim RNAseq Reads
+1. Run ``fastp.py`` to trim RNAseq Reads
+
+Parameters:
+* `-se` or `--single_end`: include at beginning of parameters if data is single end
+* `-f` or `--fastq_dir`: path to fastq directory
+* `-o` or `--output`: path to output directory
+
+Example: 
+PE data
+```
+nohup python3 fastp.py -f fastq_dir -o output_dir &
+```
+SE data
+```
+nohup python3 fastp.py -se -f fastq_dir -o output_dir &
+```
 
 ### Download Fastq Files of WGS from SRA
 
