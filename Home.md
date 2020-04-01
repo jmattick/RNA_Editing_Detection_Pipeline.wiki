@@ -28,7 +28,7 @@ nohup python3 get_reference_data.py -i reference_data.txt -o output_path &
 1. Run ``index_genome_STAR.py`` to index the genome for STAR. 
 
 Parameters: 
-* `-f- or `--fasta`: path to genome fasta file
+* `-f` or `--fasta`: path to genome fasta file
 * `-a` or `--gtf_annotation`: path to genome gtf annotation
 * `-o` or `--output`: path to output directory
 
