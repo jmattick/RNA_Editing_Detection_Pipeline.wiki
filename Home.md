@@ -69,6 +69,20 @@ SE data
 nohup python3 fastp.py -se -f fastq_dir -o output_dir &
 ```
 
+### Align RNAseq Reads 
+1. Make sure genome has been indexed for STAR
+2. Run ``align_STAR.py`` to align paired-end data to the genome
+
+Parameters: 
+* `-f` or `--fastq_dir`: path to directory containing fastq files
+* `-g` or `--genome_idx`: path to STAR genome index
+* `-o` or `--output`: path to output directory
+
+Example:
+```
+nohup python align_STAR.py -f fastq_dir -g genome_index -o output_dir &
+```
+
 ### Download Fastq Files of WGS from SRA
 
 1. Create a txt file containing a list of ERR accession numbers.
