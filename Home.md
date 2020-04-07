@@ -96,3 +96,14 @@ Example:
 ```
 nohup python3 get_WGS_data.py -a acc.txt -o output_path &
 ```
+### Align DNAseq Reads 
+* Run ``align_bwa.py`` to align paired-end data to the genome
+
+Parameters: 
+* `-fq` or `--fastq_dir`: path to directory containing fastq files
+* `-fa` or `--fasta_dir`: path to STAR genome index
+
+Example:
+```
+nohup python3 align_bwa.py -fq fastq_dir -fa fasta_dir &
+```
