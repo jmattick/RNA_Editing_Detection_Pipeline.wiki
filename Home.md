@@ -101,7 +101,7 @@ nohup python3 get_WGS_data.py -a acc.txt -o output_path &
 
 Parameters: 
 * `-fq` or `--fastq_dir`: path to directory containing fastq files
-* `-fa` or `--fasta_dir`: path to STAR genome index
+* `-fa` or `--fasta_dir`: path to directory containing genome fasta file
 
 Example:
 ```
