@@ -1,1 +1,6 @@
-RNA Editing Detection Pipeline
+REDp: RNA Editing Detection Pipeline
+
+### Abstract
+RNA editing is a widespread post-transcriptional mechanism able to modify RNA by the host enzymes. Adenosine-to-Inosine (A-to-I) conversion, one of many RNA editing mechanisms, has been proven to play a pleiotropic role in neuron development and neurological diseases. Detecting the A-to-I event in a large-scale transcriptomic dataset is a very compelling and however, challenging task. Previously a computational tool called REDItools was developed to detect the RNA editing in RNA-seq data. However, this tool requires many preparational files and only accepts sequence data that is pre-processed. We here developed a pipeline to automate the entire process, from downloading the required sequence data to produce the final report. This pipeline will enable users who have no experience in using Linux command lines to use this tool. In addition, we converted the scripts of the tool from python2 to python3 so that it would be compatible with other applications written in python3 (correct??). We outline the usage, required parameters, and analysis of the application of our tool, which is available at https://github.com/jmattick/RNA_Editing_Detection_Pipeline/wiki.
+
+### Introduction
