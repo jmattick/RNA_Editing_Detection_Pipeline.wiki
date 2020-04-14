@@ -134,13 +134,11 @@ nohup python3 get_WGS_data.py -a acc.txt -o output_path &
 1. Run ``index_genome_bwa.py`` to index the genome for BWA. 
 
 Parameters: 
-* `-f` or `--fasta`: path to genome fasta file
-* `-a` or `--gtf_annotation`: path to genome gtf annotation
-* `-o` or `--output`: path to output directory
+* `-f` or `--fasta_dir`: path to genome fasta file
 
 Example:
 ```
-nohup python3 index_genome_STAR.py -f genome.fa -a annotation.gtf -o index_output/ &
+nohup python3 index_genome_bwa.py -f fasta_dir &
 ```
 
 
