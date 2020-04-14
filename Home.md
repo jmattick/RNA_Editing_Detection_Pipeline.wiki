@@ -104,9 +104,22 @@ Example:
 nohup python align_STAR.py -f fastq_dir -g genome_index -o output_dir &
 ```
 
+### Detection of the strand orientation of RNAseq reads
+
+1. Run ``infer_strand_direction.py``
+
+Parameters:
+* `-d` or `--bam_dir`: path to directory containing bams
+* `-r` or `--ref_seq_bed`: path to refseq bed file
+
+Example:
+```
+nohup python3 infer_strand_direction.py -d bam_dir -r ref_seq_bed &
+```
+
 ### Download Fastq Files of WGS from SRA
 
-1. Create a txt file containing a list of ERR accession numbers.
+1. Create a text file containing a list of ERR accession numbers.
 2. Run ``get_WGS_data.py`` to download data
 
 Parameters: 
