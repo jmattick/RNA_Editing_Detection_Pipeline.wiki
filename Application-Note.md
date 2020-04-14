@@ -14,7 +14,7 @@ This tool combines several bioinformatics tools into a single pipeline to proces
 
 ### Results
 
-This pipeline downloads and processes raw FASTQ files into the BAM file input required by REDItools by aligning reads to the genome using either STAR or BWA. Once aligned, the BAM files are passed through a series of REDItools scripts to compare DNA and RNA sequences and identify potential RNA editing sites. The final output format of this pipeline is a tab-delimited file containing RNA editing candidates. 
+This pipeline downloads and processes raw FASTQ files into the BAM file input required by REDItools by aligning reads to the genome using either STAR or BWA. Once aligned, the BAM files are passed through a series of REDItools scripts to compare DNA and RNA sequences and identify potential RNA editing sites. These RNA editing sites undergo additional filters using the REDItools scripts. The final output format of this pipeline is a tab-delimited file containing RNA editing candidates. 
 
 ### References
 
