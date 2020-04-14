@@ -10,7 +10,7 @@ Previously, Lo Giudice et al have developed a software package, named REDItools,
 
 ### Implementation
 
-REDp combines several bioinformatics tools into a single pipeline to process raw FASTQ files and output a table of candidate RNA editing sites. The pipeline is implemented in python3 to run all of the required steps. The core RNA editing detection is performed by REDItools, which requires BAM file input [1]. This pipeline handles the downloading and pre-processing of required reference data and raw FASTQ files. Sequencing data is downloading using NCBI’s sra-toolkit (citation). Since this step depends on NCBI’s servers, it has the potential to be the rate-limiting step of the pipeline and the time can vary depending on a variety of factors. Raw FASTQ files are quality checked with FastQC (citation). WGS reads are aligned to the genome with BWA (citation). RNAseq reads are quality trimmed using Fastp (citation) and aligned to the genome using STAR (citation). After pre-processing, the BAM files are run through a series of REDItools scripts to identify RNA editing candidates as described in Lo Giudice et al. Excluding the downloading of data, the overall time complexity is dependent on the on the mapping of reads to the genome. The time complexity can be represented as O(n * rlog(m)) with n representing the number of samples, r representing the number of reads per sample, and m representing the length of genome.
+REDp combines several bioinformatics tools into a single pipeline to process raw FASTQ files and output a table of candidate RNA editing sites. The pipeline is implemented in python3 to run all of the required steps. The core RNA editing detection is performed by REDItools, which requires BAM file input [1]. This pipeline handles the downloading and pre-processing of required reference data and raw FASTQ files. Sequencing data is downloading using NCBI’s sra-toolkit [2]. Since this step depends on NCBI’s servers, it has the potential to be the rate-limiting step of the pipeline and the time can vary depending on a variety of factors. Raw FASTQ files are quality checked with FastQC [3]. WGS reads are aligned to the genome with BWA [4]. RNAseq reads are quality trimmed using Fastp [5] and aligned to the genome using STAR [6]. After pre-processing, the BAM files are run through a series of REDItools scripts to identify RNA editing candidates as described in Lo Giudice et al [1]. Excluding the downloading of data, the overall time complexity is dependent on the on the mapping of reads to the genome. The time complexity can be represented as O(n * rlog(m)) with n representing the number of samples, r representing the number of reads per sample, and m representing the length of genome.
 
 ### Results
 
@@ -20,10 +20,15 @@ This pipeline downloads and processes raw FASTQ files into the BAM file input re
 
 [1] Lo Giudice, C., Tangaro, M.A., Pesole, G. et al. Investigating RNA editing in deep transcriptome datasets with REDItools and REDIportal. Nat Protoc 15, 1098–1131 (2020). https://doi.org/10.1038/s41596-019-0279-7
 
-Li Heng. Aligning sequence reads, clone sequences and assembly contigs with BWA-MEM. arXiv 1303.3997v2 (2013). https://arxiv.org/abs/1303.3997v2
+[2] http://ncbi.github.io/sra-tools/
 
-Dobin A, et al. STAR: ultrafast universal RNA-seq aligner. Bioinformatics. 2013;29:15–21. doi: 10.1093/bioinformatics/bts635
+[3] Andrews S. (2010). FastQC: a quality control tool for high throughput sequence data. Available online at: http://www.bioinformatics.babraham.ac.uk/projects/fastqc
 
-Andrews S. (2010). FastQC: a quality control tool for high throughput sequence data. Available online at: http://www.bioinformatics.babraham.ac.uk/projects/fastqc
+[4] Li Heng. Aligning sequence reads, clone sequences and assembly contigs with BWA-MEM. arXiv 1303.3997v2 (2013). https://arxiv.org/abs/1303.3997v2
 
-Shifu Chen, Yanqing Zhou, Yaru Chen, Jia Gu, fastp: an ultra-fast all-in-one FASTQ preprocessor, Bioinformatics, Volume 34, Issue 17, 01 September 2018, Pages i884–i890, https://doi.org/10.1093/bioinformatics/bty560
+[5] Shifu Chen, Yanqing Zhou, Yaru Chen, Jia Gu, fastp: an ultra-fast all-in-one FASTQ preprocessor, Bioinformatics, Volume 34, Issue 17, 01 September 2018, Pages i884–i890, https://doi.org/10.1093/bioinformatics/bty560
+
+[6] Dobin A, et al. STAR: ultrafast universal RNA-seq aligner. Bioinformatics. 2013;29:15–21. doi: 10.1093/bioinformatics/bts635
+
+
+
