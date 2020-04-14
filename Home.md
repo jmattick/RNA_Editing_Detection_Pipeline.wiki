@@ -14,7 +14,7 @@ rmsk    http://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/rmsk.txt.gz
 dbSNP   http://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/snp151.txt.gz
 rediportal_db   http://srv00.recas.ba.infn.it/webshare/rediportalDownload/table1_full.txt.gz
 ```
-2. Run ``get_reference_data.py`` to download all required data into specified directory. 
+2. Run ``get_ref_data_annotation.py`` to download all required data into specified directory and generate annotation files. 
 
 Parameters:
 * `-i` or `--input`: path to tab-delimited file containing data urls
@@ -22,7 +22,7 @@ Parameters:
 
 Example:
 ```
-nohup python3 get_reference_data.py -i reference_data.txt -o output_path &
+nohup python3 get_ref_data_annotation.py -i reference_data.txt -o output_path &
 ```
 ### Index Genome for STAR
 1. Run ``index_genome_STAR.py`` to index the genome for STAR. 
