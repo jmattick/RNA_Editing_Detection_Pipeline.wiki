@@ -158,11 +158,11 @@ nohup python3 align_bwa.py -fq fastq_dir -fa fasta_dir &
 
 Parameters:
 * `-g` or `--genome_dir`: path to directory containing the genome .fai file
-* `-s` or `--sam_dir`: path to directory containing the genome sam file
+* `-f` or `--fastq_dir`: path to directory containing the WGS fastq file and also sam file
 * `-o` or `--output_dir`: path to directory store the output files
 * `-chr` or `--chrNum`: select the chromosome number as 'chr[Int]' (e.g. -chr chr21)
 
 Example:
 ```
-nohup python3 select_map_chr.py -g genome_dir -s sam_dir -o output_dir -chr chrNum &
+nohup python3 select_map_chr.py -g genome_dir -f fastq_dir -o output_dir -chr chrNum &
 ``` 
