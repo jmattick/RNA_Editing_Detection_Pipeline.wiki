@@ -24,6 +24,8 @@ Example:
 ```
 nohup python3 get_ref_data_annotation.py -i reference_data.txt -o output_path &
 ```
+Some reference data may need to be reformatted. This can be done following the instructions in box 7 of [Lo Guidice et al](https://www.nature.com/articles/s41596-019-0279-7). This will only need to be done one time per genome release. Formatted reference data is provided in the [test dataset](https://github.com/jmattick/RNA_Editing_Detection_Pipeline/tree/master/test_data).
+
 ### Index Genome for STAR
 1. Run ``index_genome_STAR.py`` to index the genome for STAR. 
 
